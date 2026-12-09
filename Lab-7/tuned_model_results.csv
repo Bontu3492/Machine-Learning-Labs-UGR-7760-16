@@ -1,0 +1,4 @@
+Model,Mean CV F1,Std CV F1,Mean CV ROC-AUC,Mean Train F1,Best Parameters
+Decision Tree,0.4444518272425249,0.05691579704752098,0.6346648868548181,0.534885455671979,"{'classifier__max_depth': 5, 'classifier__max_leaf_nodes': 10, 'classifier__min_samples_leaf': 1}"
+Random Forest,0.4250828355869567,0.08396876899104927,0.6942613780828883,0.6616336138975364,"{'classifier__max_depth': None, 'classifier__max_leaf_nodes': None, 'classifier__min_samples_leaf': 5, 'classifier__n_estimators': 100}"
+Gradient Boosting,0.4272843877894295,0.055851648242044624,0.6863193490973811,0.839012856711156,"{'classifier__learning_rate': 0.1, 'classifier__max_depth': 3, 'classifier__min_samples_leaf': 3, 'classifier__n_estimators': 150}"
